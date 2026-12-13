@@ -1,4 +1,189 @@
-href="https://www.rustore.ru/catalog/app/ru.olegk3.shlagbaum"
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Komlev — независимый разработчик мобильных приложений для Android.">
+<title>Komlev — Мобильные приложения</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #17212b;
+}
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 28px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+.logo span {
+    color: #0077ff;
+}
+nav a {
+    color: #737780;
+    text-decoration: none;
+    font-size: 14px;
+}
+.hero {
+    padding: 90px 0 55px;
+}
+.hero small {
+    color: #0077ff;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+h1 {
+    font-size: clamp(36px, 6vw, 68px);
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+p {
+    color: #737780;
+    line-height: 1.6;
+}
+.section-title {
+    font-size: 26px;
+    margin-bottom: 24px;
+}
+.apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    gap: 22px;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 28px;
+    border-radius: 24px;
+    border: 1px solid #e8ebef;
+    box-shadow: 0 5px 25px #00000005;
+    transition: transform .2s, box-shadow .2s;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #0000000c;
+}
+.app-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 21px;
+    object-fit: cover;
+    border: 1px solid #eeeeee;
+}
+.category {
+    font-size: 12px;
+    color: #0077ff;
+    margin-top: 24px;
+    font-weight: bold;
+}
+.card h2 {
+    font-size: 23px;
+    margin: 12px 0 0;
+}
+.card p {
+    flex-grow: 1;
+    font-size: 15px;
+}
+.button {
+    display: block;
+    text-align: center;
+    background: #0077ff;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 16px;
+}
+.button:hover {
+    background: #0065dc;
+}
+.contact {
+    margin-top: 50px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 24px;
+    border: 1px solid #e8ebef;
+}
+.contact a {
+    color: #0077ff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+footer {
+    margin-top: 45px;
+    padding: 24px 0;
+    border-top: 1px solid #ddd;
+    color: #888;
+    font-size: 13px;
+}
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    .hero {
+        padding: 55px 0 35px;
+    }
+    .card {
+        padding: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <div class="logo">Komlev<span>.</span></div>
+    <nav>
+        <a href="#apps">Приложения</a>
+        &nbsp;&nbsp;
+        <a href="#contact">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <small>НЕЗАВИСИМЫЙ РАЗРАБОТЧИК</small>
+    <h1>Простые приложения.<br>Реальная польза.</h1>
+    <p>Создаю мобильные приложения, которые помогают решать повседневные задачи, открывать новое и делать жизнь удобнее.</p>
+</section>
+
+<h2 class="section-title" id="apps">Мои приложения</h2>
+
+<section class="apps">
+
+<article class="card">
+    <img class="app-icon"
+    src="https://static.rustore.ru/imgproxy/dtF4af-m_QqMxJk3hW86UfyHWyPylZTAowPmURzwQYQ/preset:web_app_icon_62/plain/https:/static.rustore.ru/2026/12/2/c3/apk/2063774060/content/ICON/dba989bd-d3ed-4f7a-af97-6c434d92bb90.png@webp"
+    alt="Шлагбаум, быстрый вызов">
+
+    <div class="category">ПОЛЕЗНЫЕ ИНСТРУМЕНТЫ</div>
+
+    <h2>Шлагбаум, быстрый вызов</h2>
+
+    <p>Приложение для открытия шлагбаумов телефонным звонком. Добавляйте свои шлагбаумы, сохраняйте номера въезда и выезда и управляйте ими одним нажатием. Поддерживает виджеты, выбор SIM-карты и автоматическое завершение вызова.</p>
+
+    <a class="button"
+        href="https://www.rustore.ru/catalog/app/ru.olegk3.shlagbaum"
     target="_blank" rel="noopener">
     Скачать в RuStore
     </a>
